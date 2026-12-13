@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+data/docguard.sqlite3
+data/.session_secret
+data/uploads/
+eval/results.json

@@ -1,0 +1,24 @@
+[
+  {"pdf": "company_policy.pdf", "question": "How many days of paid annual leave does an employee get?", "expected_answer_contains": ["18"], "expected_page": 3, "type": "direct"},
+  {"pdf": "company_policy.pdf", "question": "When is salary paid every month?", "expected_answer_contains": ["last working day"], "expected_page": 5, "type": "synonym"},
+  {"pdf": "company_policy.pdf", "question": "Can I work from home, and how often?", "expected_answer_contains": ["2 days"], "expected_page": 6, "type": "paraphrase"},
+  {"pdf": "company_policy.pdf", "question": "When do I need a doctor's note for being ill?", "expected_answer_contains": ["2"], "expected_page": 4, "type": "synonym"},
+  {"pdf": "company_policy.pdf", "question": "Who approved this handbook?", "expected_answer_contains": ["Meera Krishnan"], "expected_page": 1, "type": "direct"},
+  {"pdf": "company_policy.pdf", "question": "What is the company's maternity leave policy?", "answerable": false, "type": "not_in_pdf"},
+  {"pdf": "company_policy.pdf", "question": "What is the office address of Northwind Traders?", "answerable": false, "type": "not_in_pdf"},
+
+  {"pdf": "resume_arjun.pdf", "question": "Which college did Arjun study at?", "expected_answer_contains": ["PSG"], "expected_page": 2, "type": "direct"},
+  {"pdf": "resume_arjun.pdf", "question": "Where is he currently employed?", "expected_answer_contains": ["CloudPeak"], "expected_page": 4, "type": "paraphrase"},
+  {"pdf": "resume_arjun.pdf", "question": "By how much did he make the service faster?", "expected_answer_contains": ["40"], "expected_page": 4, "type": "paraphrase"},
+  {"pdf": "resume_arjun.pdf", "question": "What cloud certification does he hold?", "expected_answer_contains": ["AWS", "Solutions Architect"], "expected_page": 7, "type": "direct"},
+  {"pdf": "resume_arjun.pdf", "question": "What is the name of his open-source project?", "expected_answer_contains": ["QuickCache"], "expected_page": 6, "type": "direct"},
+  {"pdf": "resume_arjun.pdf", "question": "What is his expected salary?", "answerable": false, "type": "not_in_pdf"},
+  {"pdf": "resume_arjun.pdf", "question": "What is Arjun's phone number?", "answerable": false, "type": "not_in_pdf"},
+
+  {"pdf": "photosynthesis_article.pdf", "question": "Who wrote this article?", "expected_answer_contains": ["Lakshmi Narayanan"], "expected_page": 1, "type": "direct"},
+  {"pdf": "photosynthesis_article.pdf", "question": "Which enzyme is important in the Calvin cycle?", "expected_answer_contains": ["RuBisCO"], "expected_page": 5, "type": "direct"},
+  {"pdf": "photosynthesis_article.pdf", "question": "Where in the cell does this process take place?", "expected_answer_contains": ["chloroplast"], "expected_page": 3, "type": "paraphrase"},
+  {"pdf": "photosynthesis_article.pdf", "question": "What gas is given off when water is split?", "expected_answer_contains": ["oxygen"], "expected_page": 4, "type": "paraphrase"},
+  {"pdf": "photosynthesis_article.pdf", "question": "Name two crops that cope well with hot, dry weather.", "expected_answer_contains": ["maize", "sugarcane"], "expected_page": 7, "type": "synonym"},
+  {"pdf": "photosynthesis_article.pdf", "question": "How does photosynthesis work in algae living in the deep ocean?", "answerable": false, "type": "not_in_pdf"}
+]
